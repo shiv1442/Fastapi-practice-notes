@@ -1,0 +1,21 @@
+# virtual environments
+fenv/
+.venv/
+venv/
+
+# python cache
+__pycache__/
+*.pyc
+
+# databases and uploaded files created while running the examples
+*.db
+uploads/
+
+# secrets and local settings
+.env
+.env.*
+
+# editor / OS files
+.vscode/
+.idea/
+.DS_Store

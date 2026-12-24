@@ -1,0 +1,13 @@
+# Versions these notes were written and tested with
+fastapi==0.128.1
+uvicorn==0.40.0
+pydantic==2.13.0
+SQLAlchemy==2.0.49
+python-jose==3.5.0
+passlib==1.7.4
+python-multipart==0.0.22
+httpx==0.28.1
+
+# bcrypt MUST stay on 4.x: passlib 1.7.4 crashes with bcrypt 5.x
+# (ValueError: password cannot be longer than 72 bytes). See app/notes/ex19.
+bcrypt==4.0.1
